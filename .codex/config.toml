@@ -1,0 +1,6 @@
+# Project-scoped Codex settings. Codex reads this file only after you trust this project.
+# Start the server first: uv run python lab/orders_mcp_server.py
+[mcp_servers.orders]
+url = "http://127.0.0.1:8000/mcp"
+# Read-only tools run without asking. Anything else (orders_issue_refund) asks you first.
+default_tools_approval_mode = "writes"

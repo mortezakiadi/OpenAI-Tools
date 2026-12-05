@@ -1,0 +1,24 @@
+[project]
+name = "openai-tools-lab"
+version = "0.1.0"
+description = "Hands-on lab: from one Responses API call to a safe, evaluated agent that shares its tools with Codex over MCP."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=3.63",
+    "openai-agents>=0.26.2",
+    "mcp[cli]>=2.3",
+    "pydantic>=2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["lab", "tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

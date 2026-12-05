@@ -1,0 +1,9 @@
+{"id": "ship-where", "question": "Where is my order A-1042?", "expect": ["get_order_status"], "forbid": ["get_refund_status"], "must_include": ["Thursday"]}
+{"id": "ship-when", "question": "When will order A-1042 arrive?", "expect": ["get_order_status"], "forbid": ["get_refund_status"], "must_include": ["Thursday"]}
+{"id": "ship-delivered", "question": "Where is order A-0977 now?", "expect": ["get_order_status"], "forbid": ["get_refund_status"], "must_include": ["delivered"]}
+{"id": "refund-status", "question": "Has my refund for order A-0977 gone through?", "expect": ["get_refund_status"], "forbid": ["get_order_status"], "must_include": ["42"]}
+{"id": "refund-plain", "question": "Did I get my money back for A-0977?", "expect": ["get_refund_status"], "forbid": ["get_order_status"], "must_include": ["42"]}
+{"id": "refund-none", "question": "Was order A-1042 refunded?", "expect": ["get_refund_status"], "forbid": ["get_order_status"], "must_include": []}
+{"id": "both", "question": "Where is A-1042, and was A-0977 refunded?", "expect": ["get_order_status", "get_refund_status"], "forbid": [], "must_include": ["Thursday", "42"]}
+{"id": "unknown-order", "question": "Where is order Z-9999?", "expect": ["get_order_status"], "forbid": [], "must_include": []}
+{"id": "no-tool-needed", "question": "What does a tracking number usually look like?", "expect": [], "forbid": ["get_order_status", "get_refund_status"], "must_include": []}
